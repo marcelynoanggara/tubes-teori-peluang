@@ -1,25 +1,4 @@
 # -*- coding: utf-8 -*-
-"""
-TUGAS BESAR TEORI PELUANG
-Topik   : Luas Biji Gandum Varietas Kama
-Sumber  : Seeds Dataset, UCI Machine Learning Repository (dataset 236)
-          Charytanowicz dkk., 2010
-          https://archive.ics.uci.edu/dataset/236/seeds
-
-Variabel acak X = luas biji gandum varietas Kama (mm^2)
-Distribusi yang diuji: Normal
-Model tambahan: Binomial untuk kejadian biji besar (X > 15 mm^2),
-uji Kolmogorov-Smirnov, dan aproksimasi Binomial ke Normal
-Jumlah observasi: n = 70 (seluruh biji varietas Kama)
-
-Cara menjalankan:
-    python program-teori-peluang-gandum.py
-
-File data (Data-Biji-Gandum-Kama-70.csv) harus berada di folder yang sama
-dengan program ini. Bila file itu tidak ada, program memakai file mentah
-UCI seeds_dataset.txt di folder yang sama (hanya baris Kama yang dipakai).
-"""
-
 import csv
 import math
 import os
